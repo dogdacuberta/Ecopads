@@ -287,13 +287,13 @@ h5{
             {% csrf_token %}
 
             <div class="mb-3">
-                <input required name="email" type="email" class="form-control" id="exampleFormControlInput1" placeholder="E-mail">
+                <input maxlength="250" required name="email" type="email" class="form-control" id="exampleFormControlInput1" placeholder="E-mail">
               </div>
     
             <div class="form-floating">
                
                 
-      <textarea required name="mensagem" class="form-control" placeholder="Mensagem" id="floatingTextarea2" ></textarea>
+      <textarea maxlength="524288" required name="mensagem" class="form-control" placeholder="Mensagem" id="floatingTextarea2" ></textarea>
       
       <div id="btn">  <button type="submit" class="btn btn-danger">Enviar</button></div>
       
